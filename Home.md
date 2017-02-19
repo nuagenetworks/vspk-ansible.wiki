@@ -1,5 +1,5 @@
 <div class="section" id="nuage-vspk-manage-nuage-vsp-environments">
-<span id="nuage-vspk"></span><h1>nuage_vspk - Manage Nuage VSP environments<a class="headerlink" href="#nuage-vspk-manage-nuage-vsp-environments" title="Permalink to this headline">¶</a></h1>
+<span id="nuage-vspk"></span><h1>nuage_vspk - Manage Nuage VSP environments<a class="headerlink" href="#nuage-vspk-manage-nuage-vsp-environments" title="Permalink to this headline"></a></h1>
 <div class="versionadded">
 <p><span class="versionmodified">New in version 2.2.</span></p>
 </div>
@@ -18,13 +18,13 @@
 </ul>
 </div>
 <div class="section" id="synopsis">
-<h2><a class="toc-backref" href="#id1">Synopsis</a><a class="headerlink" href="#synopsis" title="Permalink to this headline">¶</a></h2>
+<h2><a class="toc-backref" href="#id1">Synopsis</a><a class="headerlink" href="#synopsis" title="Permalink to this headline"></a></h2>
 <ul class="simple">
 <li>Manage or find Nuage VSP entities, this includes create, update, delete, assign, unassign and find, with all supported properties.</li>
 </ul>
 </div>
 <div class="section" id="requirements-on-host-that-executes-module">
-<h2><a class="toc-backref" href="#id2">Requirements (on host that executes module)</a><a class="headerlink" href="#requirements-on-host-that-executes-module" title="Permalink to this headline">¶</a></h2>
+<h2><a class="toc-backref" href="#id2">Requirements (on host that executes module)</a><a class="headerlink" href="#requirements-on-host-that-executes-module" title="Permalink to this headline"></a></h2>
 <blockquote>
 <div><ul class="simple">
 <li>Supports Nuage VSP 4.0Rx</li>
@@ -34,7 +34,7 @@
 </div></blockquote>
 </div>
 <div class="section" id="options">
-<h2><a class="toc-backref" href="#id3">Options</a><a class="headerlink" href="#options" title="Permalink to this headline">¶</a></h2>
+<h2><a class="toc-backref" href="#id3">Options</a><a class="headerlink" href="#options" title="Permalink to this headline"></a></h2>
 <table border=1 cellpadding=4>
 <tr>
 <th class="head">parameter</th>
@@ -100,7 +100,7 @@
     </table>
 </br></div>
 <div class="section" id="examples">
-<h2><a class="toc-backref" href="#id4">Examples</a><a class="headerlink" href="#examples" title="Permalink to this headline">¶</a></h2>
+<h2><a class="toc-backref" href="#id4">Examples</a><a class="headerlink" href="#examples" title="Permalink to this headline"></a></h2>
 <blockquote>
 <div><div class="highlight-YAML+Jinja"><div class="highlight"><pre><span></span><span class="c1"># This can be executed as a single role, with the following vars</span>
 <span class="c1"># vars:</span>
@@ -263,7 +263,7 @@
 </div></blockquote>
 </div>
 <div class="section" id="return-values">
-<h2><a class="toc-backref" href="#id5">Return Values</a><a class="headerlink" href="#return-values" title="Permalink to this headline">¶</a></h2>
+<h2><a class="toc-backref" href="#id5">Return Values</a><a class="headerlink" href="#return-values" title="Permalink to this headline"></a></h2>
 <p>Common return values are documented here <a class="reference internal" href="https://docs.ansible.com/ansible/common_return_values.html"><span class="doc">Return Values</span></a>, the following are the fields unique to this module:</p>
 <table border=1 cellpadding=4>
 <tr>
@@ -292,17 +292,17 @@
 </table>
 </br></br></div>
 <div class="section" id="notes">
-<h2><a class="toc-backref" href="#id6">Notes</a><a class="headerlink" href="#notes" title="Permalink to this headline">¶</a></h2>
+<h2><a class="toc-backref" href="#id6">Notes</a><a class="headerlink" href="#notes" title="Permalink to this headline"></a></h2>
 <div class="admonition note">
 <p class="first admonition-title">Note</p>
 <p class="last">Check mode is supported, but with some caveats. It will not do any changes, and if possible try to determine if it is able do what is requested. In case a parent id is provided from a previous task, it might be empty and if a search is possible on root, it will do so, which can impact performance.</p>
 </div>
 <div class="section" id="status">
-<h3><a class="toc-backref" href="#id7">Status</a><a class="headerlink" href="#status" title="Permalink to this headline">¶</a></h3>
+<h3><a class="toc-backref" href="#id7">Status</a><a class="headerlink" href="#status" title="Permalink to this headline"></a></h3>
 <p>This module is flagged as <strong>preview</strong> which means that it is not guaranteed to have a backwards compatible interface.</p>
 </div>
 <div class="section" id="support">
-<h3><a class="toc-backref" href="#id8">Support</a><a class="headerlink" href="#support" title="Permalink to this headline">¶</a></h3>
+<h3><a class="toc-backref" href="#id8">Support</a><a class="headerlink" href="#support" title="Permalink to this headline"></a></h3>
 <p>This module is community maintained without core committer oversight.</p>
 <p>For more information on what this means please read <a class="reference internal" href="https://docs.ansible.com/ansible/modules_support.html"><span class="doc">Module Support</span></a></p>
 <p>For help in developing on modules, should you be so inclined, please read <a class="reference internal" href="https://docs.ansible.com/ansible/community.html"><span class="doc">Community Information &amp; Contributing</span></a>, <a class="reference internal" href="https://docs.ansible.com/ansible/dev_guide/developing_test_pr.html"><span class="doc">Helping Testing PRs</span></a> and <a class="reference internal" href="https://docs.ansible.com/ansible/dev_guide/developing_modules.html"><span class="doc">Developing Modules</span></a>.</p>
