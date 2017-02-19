@@ -44,29 +44,11 @@
 <th class="head">comments</th>
 </tr>
         <tr>
-<td>api_enterprise<br/><div style="font-size: small;"></div></td>
-<td>yes</td>
-<td></td>
-    <td><ul></ul></td>
-    <td><div>The enterprise to connect to the Nuage VSP environment (example csp).</div></td></tr>
-        <tr>
-<td>api_password<br/><div style="font-size: small;"></div></td>
-<td>yes</td>
-<td></td>
-    <td><ul></ul></td>
-    <td><div>The password to connect to the Nuage VSP environment (example csproot).</div></td></tr>
-        <tr>
-<td>api_url<br/><div style="font-size: small;"></div></td>
-<td>yes</td>
-<td></td>
-    <td><ul></ul></td>
-    <td><div>The URL to connect to the Nuage VSP environment (example https://10.0.0.1:8443).</div></td></tr>
-        <tr>
-<td>api_username<br/><div style="font-size: small;"></div></td>
-<td>yes</td>
-<td></td>
-    <td><ul></ul></td>
-    <td><div>The username to connect to the Nuage VSP environment (example csproot).</div></td></tr>
+    <td>auth<br/><div style="font-size: small;"></div></td>
+    <td>yes</td>
+    <td></td>
+        <td><ul></ul></td>
+        <td><div>Dict with the authentication information required to connect to a Nuage VSP environment.</div><div>Requires a <em>api_username</em> parameter (example csproot).</div><div>Requires a <em>api_password</em> parameter (example csproot).</div><div>Requires a <em>api_enterprise</em> parameter (example csp).</div><div>Requires a <em>api_url</em> parameter (example https://10.0.0.10:8443).</div></td></tr>
         <tr>
 <td>command<br/><div style="font-size: small;"></div></td>
 <td>no</td>
@@ -122,10 +104,11 @@
 <blockquote>
 <div><div class="highlight-YAML+Jinja"><div class="highlight"><pre><span></span><span class="c1"># This can be executed as a single role, with the following vars</span>
 <span class="c1"># vars:</span>
-<span class="c1">#   nuage_api_username: csproot</span>
-<span class="c1">#   nuage_api_password: csproot</span>
-<span class="c1">#   nuage_api_enterprise: csp</span>
-<span class="c1">#   nuage_api_url: https://10.0.0.254:8443</span>
+<span class="c1">#   auth:</span>
+<span class="c1">#     api_username: csproot</span>
+<span class="c1">#     api_password: csproot</span>
+<span class="c1">#     api_enterprise: csp</span>
+<span class="c1">#     api_url: https://10.0.0.254:8443</span>
 <span class="c1">#   enterprise_name: Ansible-Enterprise</span>
 <span class="c1">#   enterprise_new_name: Ansible-Updated-Enterprise</span>
 
